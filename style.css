@@ -39,3 +39,7 @@ button {
   font-weight: 700;
   cursor: pointer;
 }
+
+button: active {
+  transform: scale(0.97);
+}
